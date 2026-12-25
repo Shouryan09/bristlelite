@@ -2,8 +2,6 @@
 
 Code and build guides for a prototype smart toothbrush. It scans for red glow under violet light, brushes the worst zones longer, watches how hard you press, and talks to an app.
 
-The code was written with Claude, an AI assistant.
-
 **It's for model teeth on a bench. Don't put it in anyone's mouth.** `TEST_PROCEDURES.md` lists what would have to come first.
 
 ## Start here
@@ -29,6 +27,5 @@ The guides mention a `CAD/` folder of print files, which is not in this reposito
 - **After a safety review**, the design got a motor fuse, a watchdog, and changes to the head and light clip. Those are meant to lower the risks, not remove them. Have someone qualified check it before you build or demonstrate it.
 - **Checked on the computer:** firmware logic, app, part fits, strength estimates and slicing.
 - **Compiled for the real board** without errors, but never run on one.
-- **Not done yet:** nothing has been printed or built.
 - **"AI" here** is a small model you train yourself with example readings. Until you do, its scores mean nothing.
 - **Red glow isn't the same as plaque.** Don't claim it detects cavities or gum disease.
