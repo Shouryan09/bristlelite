@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BristleLite</title>
+<style>
+:root{--navy:#1c2569;--ink:#1d2433;--slate:#46708f;--blue:#2f8fb3;--cyan:#cff6fc;--green:#82ab92;--cream:#fdfaf7;--card:#efece6;--red:#c9474f;--orange:#ef7d33;--good:#2c8f55;--mid:#c98a12;color-scheme:light}
+*{box-sizing:border-box}html{background:#dfeefa}body{margin:0;font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}
+#app{position:relative;max-width:440px;min-height:100dvh;margin:auto;background:var(--cream);padding:18px 18px 96px;overflow:hidden;isolation:isolate}
+#app.plain{padding-bottom:32px}
+.shape{position:absolute;z-index:-1;pointer-events:none}
+.s1{top:0;right:0;width:46%;height:250px;background:var(--cyan);clip-path:polygon(0 0,100% 0,100% 88%,82% 100%,45% 62%)}
+.s2{top:0;right:0;width:20%;height:120px;background:var(--green);clip-path:polygon(0 0,100% 0,100% 100%,18% 55%)}
+.s3{bottom:0;left:0;width:36%;height:260px;background:var(--cyan);clip-path:polygon(0 0,62% 30%,70% 70%,100% 100%,0 100%)}
+.s4{bottom:0;left:0;width:19%;height:130px;background:var(--green);clip-path:polygon(0 0,80% 62%,100% 100%,0 100%)}
+#app.home .s3,#app.home .s4{display:none}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:600;line-height:1.2;margin:0;text-wrap:balance}h1{font-size:28px}h2{font-size:19px;margin:26px 0 10px}
+p{margin:8px 0}.dim{color:#566074;font-size:14px}.center{text-align:center}
+button{font:inherit;font-weight:600;color:var(--navy);background:#e6e6ec;border:0;border-radius:14px;padding:13px 18px;min-height:48px;cursor:pointer}
+button:hover{filter:brightness(.97)}button:active{transform:translateY(1px)}button:disabled{opacity:.45;cursor:default}
+button.main{background:var(--navy);color:#fff}button.wide{width:100%;margin-top:10px}button.link{background:none;text-decoration:underline;font-weight:500;min-height:44px;padding:8px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+input[type=text]{font:inherit;width:100%;padding:13px;border:1px solid #a9b1c0;border-radius:12px;background:#fff}
+.top{display:flex;align-items:center;gap:10px;margin-bottom:16px;font-weight:700}.top .logo{width:34px;height:34px}.top span{flex:1}
+.pill{font-size:13px;font-weight:600;padding:5px 10px;border-radius:99px;background:#fff;border:1px solid #cfd6e0;white-space:nowrap}.pill.demo{background:#fff2d8;border-color:#e9c67c}
+.box{background:var(--card);border-radius:18px;padding:16px;margin-top:12px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}.scan{background:var(--card);border-radius:18px;padding:12px;text-align:left;width:100%;font-weight:400;color:var(--ink)}
+.scan.big{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.quads{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:8px}.q{border-radius:9px;color:#fff;font-size:12px;font-weight:700;padding:6px 2px;text-align:center}
+.scan.big .q{font-size:14px;padding:10px 4px}.when{font-size:12px;color:#566074;margin-top:8px;grid-column:1/-1}
+nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(440px,100%);display:flex;background:#fff;border-top:1px solid #d9dee6;padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+nav button{flex:1;background:none;font-size:14px;padding:8px 2px;color:#566074}nav button[aria-current=page]{color:var(--navy);background:#e4f3f8}
+.plan{width:100%;text-align:left;font-weight:400;color:var(--ink);background:#e9e8ec;border:2px solid transparent;padding:18px;margin-top:12px;border-radius:16px}.plan[aria-pressed=true]{border-color:var(--navy)}.plan b{font:600 20px Georgia,serif}.plan ul{margin:8px 0 0;padding-left:18px;font-size:14px}
+.note{background:#e4f3f8;border-radius:12px;padding:10px 12px;font-size:14px;margin-top:14px}.err{background:#fbe3e3;color:#7c1f26}
+.meter{height:12px;border-radius:9px;background:#fff;overflow:hidden}.meter i{display:block;height:100%;background:var(--good);transition:width .15s}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:center}.row+.row{margin-top:10px}.seg{display:flex;gap:6px}.seg button{flex:1;padding:10px 4px;font-size:14px}.seg button[aria-pressed=true]{background:var(--navy);color:#fff}
+.time{font-size:44px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--navy);line-height:1}
+svg text{font-family:system-ui,sans-serif}ul.tips{padding-left:18px;margin:6px 0}ul.tips li{margin:6px 0}
+.bars{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;font-size:13px;align-items:center}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body><main id="app" aria-live="off"></main><script src="logic.js"></script><script src="brush.js"></script><script src="app.js"></script></body>
+</html>
